@@ -1,0 +1,17 @@
+FORME — QUICK START
+
+1) Unzip this project.
+2) Open the fitmeal-platform folder in Google Antigravity (or VS Code).
+3) Open Terminal.
+4) Run: npm install
+5) Run: npm run dev
+6) Open the localhost URL printed by the terminal.
+
+It opens with sample meals so you can explore the design. To enable real customer
+accounts, cloud-synced admin edits, customer order history and shared orders,
+connect Supabase using the complete steps in README.md.
+
+Order and subscription checkout currently records a scheduled REQUEST; it does
+not charge a card or activate automatic recurring billing. Resend and Razorpay
+server-side starters are included, but provider accounts, keys and a completed
+verified payment flow are required before accepting payments.

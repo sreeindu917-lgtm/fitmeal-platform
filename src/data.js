@@ -1,0 +1,16 @@
+export const starterMeals = [
+  {id:'m1',name:'Peri Peri Chicken Bowl',category:'Chicken',diet:'nonveg',price:279,calories:520,protein:42,description:'Grilled peri peri chicken, herbed rice, crunchy greens and a cooling yoghurt dressing.',emoji:'🍗',image:'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m2',name:'Smoky Paneer Power Bowl',category:'Vegetarian',diet:'veg',price:239,calories:480,protein:28,description:'Tandoori paneer, brown rice, chickpeas, cucumber and mint yoghurt.',emoji:'🥗',image:'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m3',name:'Lemon Herb Chicken',category:'Chicken',diet:'nonveg',price:299,calories:495,protein:45,description:'Juicy herb chicken with roasted vegetables and lemon rice.',emoji:'🍋',image:'https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m4',name:'Chickpea & Quinoa Bowl',category:'Vegan',diet:'veg',price:219,calories:430,protein:19,description:'Quinoa, spiced chickpeas, avocado, greens and tahini dressing.',emoji:'🥑',image:'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m5',name:'Egg & Sweet Potato Box',category:'High Protein',diet:'nonveg',price:199,calories:410,protein:26,description:'Boiled eggs, roasted sweet potato, seasonal vegetables and house dip.',emoji:'🥚',image:'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m6',name:'Tofu Teriyaki Bowl',category:'Vegan',diet:'veg',price:229,calories:455,protein:23,description:'Pan-seared tofu, sesame vegetables and steamed rice with teriyaki glaze.',emoji:'🍱',image:'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m7',name:'Chicken Burrito Bowl',category:'Chicken',diet:'nonveg',price:289,calories:560,protein:43,description:'Mexican-spiced chicken, beans, rice, salsa and fresh lime.',emoji:'🌯',image:'https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1000&q=85',available:true},
+  {id:'m8',name:'Paneer Tikka Wrap',category:'Vegetarian',diet:'veg',price:189,calories:390,protein:24,description:'Tikka paneer, crisp vegetables and mint sauce in a whole-wheat wrap.',emoji:'🌮',image:'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=1000&q=85',available:true}
+];
+
+export const starterPlans = [
+  {id:'p1',name:'Daily Reset',price:249,period:'day',mealsPerDay:1,description:'One balanced meal, freshly prepared for your day.',features:['1 meal each day','Choose from the full menu','Schedule your delivery']},
+  {id:'p2',name:'Active Week',price:1499,period:'week',mealsPerDay:1,description:'A full week of easy, feel-good meals.',features:['7 meals per week','Flexible meal selection','Weekly delivery schedule'],popular:true},
+  {id:'p3',name:'Everyday Fuel',price:5299,period:'month',mealsPerDay:1,description:'A month of planned meals to help build a routine.',features:['30 meal credits','Choose veg or non-veg daily','Manage schedule with the team']}
+];
